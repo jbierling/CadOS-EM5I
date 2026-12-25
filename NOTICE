@@ -1,0 +1,41 @@
+This project uses work from:
+
+EPM2Mod, https://github.com/cfu288/EPM2Mod
+  Firmware file format in tools/build_wb.py; method and notes.
+  Focus peaking in asm/peaking.s: the idea of mixing Key Line's line image into
+  live view, and the loop that paints the colour, rewritten for the E-M5.
+
+Caduceus-EM10II, https://github.com/jbierling/Caduceus-EM10II (Apache License 2.0)
+  Panasonic aperture ring in asm/ring.s: the method, rewritten for the E-M5.
+  Based on Caduceus for the PEN E-P7 by cakelesscoder
+  (https://github.com/cakelesscoder/caduceus-ep7, Copyright 2026 cakelesscoder)
+  and on Caduceus for the E-M10 Mark IV
+  (https://github.com/hessius/Caduceus-EM10IV), both Apache License 2.0.
+  Licence text: http://www.apache.org/licenses/LICENSE-2.0
+
+om-emu, https://github.com/cfu288/om-emu
+  The emulator that the scripts in emulator/ run in.
+
+MIT License
+
+Copyright (c) 2026 Christopher Fu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+om-emu carries the same MIT terms: Copyright (c) 2026 om-emu contributors

@@ -1,0 +1,10 @@
+*.BIN
+*.bin
+*.zip
+dist/
+tmp/
+.DS_Store
+__pycache__/
+*.pyc
+/firmware/
+/em5_new_project/
